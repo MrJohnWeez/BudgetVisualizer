@@ -46,6 +46,7 @@ SUBSCRIPTION_VENDERS = [
     "Netflix",
     "Diseny Plus",
     "Anthropic",
+    "Gym",
 ]
 CHART_ITEMS: list[tuple[Column, list[str]]] = [
     (Column.CATEGORY, UTILITY_CATEGORIES),
